@@ -26,3 +26,7 @@ Existing owner decisions stand. The [harness investigation](harness-design.md), 
 ## 2026-12-17 · Public repository
 
 The owner designated [iandonaldson/scientific-skills-foundry](https://github.com/iandonaldson/scientific-skills-foundry) as public, superseding the provisional private repository choice. Publish the project documents including the CGAS draft. Keep datasets, credentials, protected fixtures and run artifacts outside the public tree. Publication does not approve any benchmark or establish a redistribution licence for third-party data.
+
+## 2026-12-17 · B01 held at suitability review
+
+The [independent review](../studies/hgsoc-2025/b01-evaluation.md) identified two unexplained exact-count discrepancies. P03 remains a proposal and FREQ-01 is blocked. Preserve revision 0 and its exact thresholds. Rounded agreement cannot establish numerical equivalence. Reopening requires independent evidence for the population and label mapping, fresh review and owner approval.

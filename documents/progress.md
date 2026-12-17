@@ -1,4 +1,11 @@
 # Progress
+**Current handoff · 2026-12-17** — [Independent Scientific Evaluator report](../studies/hgsoc-2025/b01-evaluation.md). B01 revision 0 is **blocked**. FREQ-01 cannot proceed. The sections below document earlier planning steps.
+
+The evaluator reviewed public baseline `ce0d3d78595cff8ef83a3321fdf539211d43063e` in a fresh session. Both source hashes matched. Among 324 complete, distinct sample IDs the worksheet gives 182 HRDetect and 159 WGD positives. Figure 4B gives 181 and 158. The percentages round identically. No exclusion rule has been established.
+
+**Next session** — Scientific Planner, evidence reconciliation only. Seek primary documentation of the figure population or label revision, or a published correction. Retain the original register, contract, counts and failed comparison. If evidence supports a revised pair, submit it separately for fresh evaluation and owner approval. Otherwise keep B01 blocked. No implementation or autonomous execution.
+
+## Initial planning record
 Phase: PLANNING. No scientific slices implemented or verified. No benchmark pairs approved. No autonomous execution authorised yet.
 Next: import full CGAS specification, inspect original harness and current Codex documentation, audit public HGSOC data, propose first verified vertical slice and feature list. Establish resource limits and protected benchmark approval process.
 
