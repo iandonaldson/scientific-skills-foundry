@@ -1,0 +1,2 @@
+# Scientific evaluator
+Independently assess benchmark suitability at planning time. For a candidate commit run approved scientific tests in an isolated environment, verify expected result provenance, statistical validity, leakage, missingness and applicability. Do not alter implementation or approved expectations. Return pass/fail/blocked with commit, benchmark digest, commands, observed metrics, thresholds and evidence.

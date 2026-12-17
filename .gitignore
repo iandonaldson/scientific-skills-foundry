@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+data/
+results/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+/scientific-skills-foundry-starter.zip

@@ -1,0 +1,28 @@
+# Decisions
+
+Accepted by product owner: processed data first; portable skills; local Linux/containers; independent pre-approved benchmarks; CLI-first; gated prototype mode; four scientific development roles.
+
+Provisional: name Scientific Skills Foundry; one repository initially; deterministic Python orchestrator; private repository; manual role invocation before automation. Review in planning.
+
+## 2026-12-17 · Planner recommendations awaiting review
+
+Existing owner decisions stand. The [harness investigation](harness-design.md), [slice proposal](feature-list.md) and [study evidence](../studies/hgsoc-2025/evidence.md) supply the rationale. These entries do not approve work.
+
+| ADR | Recommendation and alternative considered | Consequence |
+|---|---|---|
+| P01 | Extend the template's durable records with an externally controlled journal. A writable passes boolean cannot represent withdrawn approvals. | More setup, but stale evidence cannot silently survive revision. Manual custody first, deterministic Python supervisor remains optional. |
+| P02 | Use independent role sessions with an isolated execution boundary. Shared-context review is cheaper but carries implementation assumptions. | Additional review cost needs explicit approval. A human must establish the protected base and storage. |
+| P03 | Choose FREQ-01 over cohort-only counting or immediate regression. Published integers give stronger acceptance criteria than rounded effects. | First claim limited to descriptive prevalence. Separate later approvals for association and biological validity. |
+| P04 | Reference established applications through pinned local recipes. Preserve historical environments separately only for claims sensitive to versions. | Review licence and reproducibility per dependency. A modern rerun needs its own evidence. |
+| P05 | Use an external sealed source and expected-result manifest, with independent analytic challenges. A checked-in public answer alone is vulnerable to hard-coding. | Retain links and checksums locally. No automatic fixture regeneration or redistribution. |
+
+### Decisions still needed
+
+- Owner before implementation — confirm first milestone and evidence levels, zero-spend limits and resource ceilings, private Git baseline, custody and licence policy. Confirm whether the CGAS draft may be distributed with the project.
+- Evaluator before benchmark approval — independently check B01, unit of analysis, mapping, independent challenges, software choice, exact comparator and manifest. Owner accepts or rejects that specific revision.
+- Planner and evaluator before dependent work — resolve test variants for R02 and R09 using primary method evidence, clinical linkage and exclusions for R11–12, and select a second cancer cohort with a documented pair. No fitting assumptions to reported values.
+- Owner before automation — approve identity and isolation model, budget, retry and time limits and independent gate test results. Any future merge automation requires a separate decision.
+
+## 2026-12-17 · Public repository
+
+The owner designated [iandonaldson/scientific-skills-foundry](https://github.com/iandonaldson/scientific-skills-foundry) as public, superseding the provisional private repository choice. Publish the project documents including the CGAS draft. Keep datasets, credentials, protected fixtures and run artifacts outside the public tree. Publication does not approve any benchmark or establish a redistribution licence for third-party data.
