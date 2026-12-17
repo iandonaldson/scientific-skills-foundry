@@ -36,3 +36,9 @@ The [independent review](../studies/hgsoc-2025/b01-evaluation.md) identified two
 The [reconciliation investigation](../studies/hgsoc-2025/b01-reconciliation.md) supports proposing B01-C for the full-cohort marginals in Figure 4C. Its published counts have corroborating subgroup totals. These are multiple presentations of the same study, with no independent biological validation. Selecting this endpoint after seeing the discrepancy must remain visible to reviewers.
 
 B01 revision 0 stays blocked. No documented mechanism explains the smaller Figure 4B counts. Retain the failed comparison, original proposal and exact thresholds. No sample exclusion, replacement truth set, inferred correction or implementation is authorised. B01-C requires its own suitability verdict before any change to the development plan.
+
+## 2026-12-17 · B01-C evidence is suitable for a separate proposal
+
+The [article review](../studies/hgsoc-2025/b01-full-text.md) found no stated exclusion explaining Figure 4B. The [fresh evaluator](../studies/hgsoc-2025/b01-c-evaluation.md) confirmed the Figure 4C marginal counts and supplementary partitions against the public worksheet. Limit B01-C to descriptive aggregate agreement on processed labels. The post hoc choice and unblinded review preclude a claim of held-out validation.
+
+The verdict supports preparing a versioned proposal only. Keep the B01 failure and FREQ-01 block intact. Do not change the original thresholds or treat this review as permission to implement.

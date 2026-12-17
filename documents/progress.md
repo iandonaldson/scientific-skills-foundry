@@ -1,5 +1,13 @@
 # Progress
-**Current handoff · 2026-12-17** — [Scientific Planner reconciliation](../studies/hgsoc-2025/b01-reconciliation.md). PLANNING continues. B01 revision 0 remains **blocked** and FREQ-01 cannot proceed. No benchmark has been approved.
+**Current handoff · 2026-12-17** — PLANNING. [B01-C passed independent evidential suitability review](../studies/hgsoc-2025/b01-c-evaluation.md) for aggregate prevalence only. The [full-text check](../studies/hgsoc-2025/b01-full-text.md) found no explanation for the smaller Figure 4B groups. B01 revision 0 and FREQ-01 remain blocked. No benchmark approval, implementation or candidate testing has occurred.
+
+The evaluator confirmed all four source hashes, transcribed published counts before inspecting worksheet labels, and found exact agreement for HRD 182/324, WGD 159/324 and the four mutually exclusive groups. The session was fresh but unblinded. These observations cannot establish individual sample concordance or upstream accuracy.
+
+**Next session** — Scientific Planner, prepare a separate versioned B01-C proposal for review only. Bind source digests, selectors, exact comparator specification, independent challenges, resource limits, rights and evidence custody requirements. Preserve the original register, contract and failed B01 review. A frozen revision still needs independent review and explicit owner approval. Do not commence implementation.
+
+## 2026-12-17 · Prior planner handoff
+
+[Scientific Planner reconciliation](../studies/hgsoc-2025/b01-reconciliation.md)
 
 Figure 4C reports 182 HRD and 159 WGD positives. Supplementary Figures 8 and 10 give the same totals from 104 HRD only, 81 WGD only, 78 both and 61 neither. These counts agree with the 324-sample worksheet. They do not explain why Figure 4B and Supplementary Figure 2 give smaller group sizes.
 
