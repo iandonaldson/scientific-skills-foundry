@@ -2,7 +2,7 @@
 
 A planning-stage scaffold for converting publications into reusable, independently verified computational skills. First reference study: Ewing et al., HGSOC, 2025.
 
-**B01 is blocked.** The [independent suitability review](studies/hgsoc-2025/b01-evaluation.md) found that both exact counts in Figure 4B differ from the published worksheet. The original proposal remains available for audit. Implementation has not started.
+**B01 remains blocked.** The [independent suitability review](studies/hgsoc-2025/b01-evaluation.md) found that Figure 4B and the worksheet disagree. The [reconciliation report](studies/hgsoc-2025/b01-reconciliation.md) identifies a separate full-cohort comparison using Figure 4C. That proposal awaits independent review. Implementation has not started.
 
 Read `AGENTS.md`, `documents/product_description.md`, `documents/harness-design.md`, and the study specification before starting. This is not yet a functioning autonomous orchestrator or scientific library.
 

@@ -1,5 +1,13 @@
 # Progress
-**Current handoff · 2026-12-17** — [Independent Scientific Evaluator report](../studies/hgsoc-2025/b01-evaluation.md). B01 revision 0 is **blocked**. FREQ-01 cannot proceed. The sections below document earlier planning steps.
+**Current handoff · 2026-12-17** — [Scientific Planner reconciliation](../studies/hgsoc-2025/b01-reconciliation.md). PLANNING continues. B01 revision 0 remains **blocked** and FREQ-01 cannot proceed. No benchmark has been approved.
+
+Figure 4C reports 182 HRD and 159 WGD positives. Supplementary Figures 8 and 10 give the same totals from 104 HRD only, 81 WGD only, 78 both and 61 neither. These counts agree with the 324-sample worksheet. They do not explain why Figure 4B and Supplementary Figure 2 give smaller group sizes.
+
+**Next session** — Fresh Scientific Evaluator, suitability review of B01-C only. Independently retrieve and hash the article, supplement and worksheet. Transcribe the labelled diagonal and four strata from publication sources before inspecting worksheet counts. Check the denominator, group definitions, sample mapping and whether the proposed comparison is independent of the implementation. Record any discrepancy and issue a separate verdict. Preserve the B01 failure and the original contract. Any adoption requires a versioned proposal, protected evidence, independent review and owner approval. Do not start implementation.
+
+## 2026-12-17 · Prior evaluator handoff
+
+[Independent Scientific Evaluator report](../studies/hgsoc-2025/b01-evaluation.md). B01 revision 0 is **blocked**.
 
 The evaluator reviewed public baseline `ce0d3d78595cff8ef83a3321fdf539211d43063e` in a fresh session. Both source hashes matched. Among 324 complete, distinct sample IDs the worksheet gives 182 HRDetect and 159 WGD positives. Figure 4B gives 181 and 158. The percentages round identically. No exclusion rule has been established.
 

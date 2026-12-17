@@ -30,3 +30,9 @@ The owner designated [iandonaldson/scientific-skills-foundry](https://github.com
 ## 2026-12-17 · B01 held at suitability review
 
 The [independent review](../studies/hgsoc-2025/b01-evaluation.md) identified two unexplained exact-count discrepancies. P03 remains a proposal and FREQ-01 is blocked. Preserve revision 0 and its exact thresholds. Rounded agreement cannot establish numerical equivalence. Reopening requires independent evidence for the population and label mapping, fresh review and owner approval.
+
+## 2026-12-17 · Separate the full-cohort claim from Figure 4B
+
+The [reconciliation investigation](../studies/hgsoc-2025/b01-reconciliation.md) supports proposing B01-C for the full-cohort marginals in Figure 4C. Its published counts have corroborating subgroup totals. These are multiple presentations of the same study, with no independent biological validation. Selecting this endpoint after seeing the discrepancy must remain visible to reviewers.
+
+B01 revision 0 stays blocked. No documented mechanism explains the smaller Figure 4B counts. Retain the failed comparison, original proposal and exact thresholds. No sample exclusion, replacement truth set, inferred correction or implementation is authorised. B01-C requires its own suitability verdict before any change to the development plan.
