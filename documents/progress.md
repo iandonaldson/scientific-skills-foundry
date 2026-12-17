@@ -1,5 +1,13 @@
 # Progress
-**Current handoff · 2026-12-17** — PLANNING. [B01-C passed independent evidential suitability review](../studies/hgsoc-2025/b01-c-evaluation.md) for aggregate prevalence only. The [full-text check](../studies/hgsoc-2025/b01-full-text.md) found no explanation for the smaller Figure 4B groups. B01 revision 0 and FREQ-01 remain blocked. No benchmark approval, implementation or candidate testing has occurred.
+**Current handoff · 2026-12-17** — PLANNING. [B01-C v0.1 revision 0](../studies/hgsoc-2025/b01-c-specification.md) is ready for independent specification review. Its raw Markdown SHA-256 is `5ba54cd31bc7ff0ebb96baaf37d7eeb84f4bfb07a65941bbb7f94690daa076f8`. No protected manifest or owner approval exists. B01 revision 0 and FREQ-01 remain blocked.
+
+**Next session** — Fresh Scientific Evaluator, review this specification only. Read the required project records, evaluator role, both prior verdicts and reconciliation. Record the reviewed commit and verify the document hash above. Check source binding, publication transcription, denominator, selectors, error precedence, exact comparator, challenge coverage, resource assumptions, rights and custody. Report pass, fail or blocked for the specification with evidence and outstanding conditions. Preserve the original records and do not implement, run candidate tests or approve the benchmark.
+
+**Before human approval** — Resolve review findings and outstanding software, rights, challenge, budget and isolation requirements. A human custodian must freeze the complete evidence manifest. Require an independent positive verdict on that manifest and an explicit owner decision on the same digest, scope and budget. No implementation is authorised.
+
+## 2026-12-17 · Prior B01-C evidence review
+
+[B01-C passed independent evidential suitability review](../studies/hgsoc-2025/b01-c-evaluation.md) for aggregate prevalence only. The [full-text check](../studies/hgsoc-2025/b01-full-text.md) found no explanation for the smaller Figure 4B groups. B01 revision 0 and FREQ-01 remain blocked. No benchmark approval, implementation or candidate testing has occurred.
 
 The evaluator confirmed all four source hashes, transcribed published counts before inspecting worksheet labels, and found exact agreement for HRD 182/324, WGD 159/324 and the four mutually exclusive groups. The session was fresh but unblinded. These observations cannot establish individual sample concordance or upstream accuracy.
 
