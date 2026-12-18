@@ -1,5 +1,11 @@
 # Progress
-**Current handoff · 2026-12-18** — PLANNING. The [B01-C revision 1 custody and preparation proposal](../studies/hgsoc-2025/b01-c-r1-custody-proposal.md) awaits owner review. All proposed stages are pending. No custodian has been appointed through this proposal, no private store has been verified and no benchmark has been approved.
+**Current handoff · 2026-12-18** — PLANNING. Stage A was a documentation review only. The product owner will also act as human custodian. A fresh planner drafted the [Stage B isolation demonstration](../studies/hgsoc-2025/b01-c-r1-stage-b-proposal.md). Stage B is pending and no demonstration has run.
+
+**Next decision** — Review the proposed independent witness and limits. Privately identify any existing authorised facility, who controls the audit and retention settings, and how evidence will be retained. Resolve gaps and define the exact operations before considering a separate Stage B grant. No implementation or benchmark approval.
+
+## 2026-12-18 · Prior custody proposal
+
+The [B01-C revision 1 custody and preparation proposal](../studies/hgsoc-2025/b01-c-r1-custody-proposal.md) initially left all stages pending.
 
 **Next decision** — Privately identify the owner and proposed human custodian and decide whether to authorise stage A only. The recommendation is one zero-spend desk review of existing non-sensitive documentation, capped at 60 minutes. Record the decision, scope, actors, limits and expiry privately. Defer if no suitable private decision channel exists. Do not start probes, acquisition, fixture preparation, implementation or automation. Keep names, storage details and evidence out of public Git.
 
