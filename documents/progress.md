@@ -1,5 +1,11 @@
 # Progress
-**Current handoff · 2026-12-17** — PLANNING. [B01-C v0.1 revision 0](../studies/hgsoc-2025/b01-c-specification.md) is ready for independent specification review. Its raw Markdown SHA-256 is `5ba54cd31bc7ff0ebb96baaf37d7eeb84f4bfb07a65941bbb7f94690daa076f8`. No protected manifest or owner approval exists. B01 revision 0 and FREQ-01 remain blocked.
+**Current handoff · 2026-12-18** — PLANNING. [Independent specification review](../studies/hgsoc-2025/b01-c-specification-review.md) returned **FAIL** for B01-C v0.1 revision 0 at `742d5114527eea82fa4ab5a551bcc7ff736332b0`. The aggregate evidence remains suitable. No benchmark was approved. B01 and FREQ-01 remain blocked.
+
+**Next session** — Scientific Planner, prepare a separate revision that defines worksheet boundaries and blank-sheet behaviour and requires challenges with competing errors. Address the examples in the review. Preserve revision 0, prior verdicts and exact scientific thresholds. Request fresh independent review of the revised specification. No implementation or candidate testing.
+
+## 2026-12-17 · Prior specification handoff
+
+[B01-C v0.1 revision 0](../studies/hgsoc-2025/b01-c-specification.md) was submitted for independent specification review. Its raw Markdown SHA-256 is `5ba54cd31bc7ff0ebb96baaf37d7eeb84f4bfb07a65941bbb7f94690daa076f8`. No protected manifest or owner approval exists. B01 revision 0 and FREQ-01 remain blocked.
 
 **Next session** — Fresh Scientific Evaluator, review this specification only. Read the required project records, evaluator role, both prior verdicts and reconciliation. Record the reviewed commit and verify the document hash above. Check source binding, publication transcription, denominator, selectors, error precedence, exact comparator, challenge coverage, resource assumptions, rights and custody. Report pass, fail or blocked for the specification with evidence and outstanding conditions. Preserve the original records and do not implement, run candidate tests or approve the benchmark.
 

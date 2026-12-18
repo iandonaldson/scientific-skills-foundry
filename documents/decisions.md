@@ -43,6 +43,10 @@ The [article review](../studies/hgsoc-2025/b01-full-text.md) found no stated exc
 
 The verdict supports preparing a versioned proposal only. Keep the B01 failure and FREQ-01 block intact. Do not change the original thresholds or treat this review as permission to implement.
 
+## 2026-12-18 · Return B01-C revision 0 to planning
+
+The [independent specification review](../studies/hgsoc-2025/b01-c-specification-review.md) found that unselected cells could affect which rows count and isolated invalid cases cannot verify error precedence. Require a new revision and fresh review before adoption. Retain the publication targets and exact comparison rules. The evidence verdict remains limited to aggregate agreement.
+
 ## 2026-12-17 · B01-C specification submitted for review
 
 The [B01-C v0.1 revision 0 proposal](../studies/hgsoc-2025/b01-c-specification.md) separates the Figure 4C benchmark from the blocked Figure 4B contract. The specification digest in [progress](progress.md) identifies the document an evaluator should review. It does not authenticate a protected benchmark bundle. The prior suitability verdict covers the publication evidence only.
