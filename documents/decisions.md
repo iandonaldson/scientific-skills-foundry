@@ -56,3 +56,7 @@ Keep the original register, FREQ-01 contract and failed comparison unchanged. Re
 ## 2026-12-18 · B01-C revision 1 specification review
 
 [Revision 1](../studies/hgsoc-2025/b01-c-specification-r1.md) sets bounds from all occupied cells before selecting fields, so partially populated records cannot disappear. It requires competing defects to check global, row and within-row precedence. The [independent evaluator](../studies/hgsoc-2025/b01-c-specification-r1-review.md) found both previous issues resolved. Retain the exact 182/324 and 159/324 targets. The PASS applies only to the specification. Protected evidence, independent manifest review and owner approval remain outstanding.
+
+## 2026-12-18 · B01-C approval readiness
+
+The [Scientific Planner assessment](../studies/hgsoc-2025/b01-c-r1-readiness.md) recommends holding approval. The public specification digest identifies the reviewed document. Only the human custodian can freeze the full evidence package once the open requirements are met. Obtain independent review and an explicit owner decision on the same manifest digest, scope and budget. Candidate execution evidence belongs to a later, separately authorised phase.

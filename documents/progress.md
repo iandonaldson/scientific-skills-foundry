@@ -1,5 +1,11 @@
 # Progress
-**Current handoff · 2026-12-18** — PLANNING. [B01-C v0.1 revision 1](../studies/hgsoc-2025/b01-c-specification-r1.md) received an [independent specification-only PASS](../studies/hgsoc-2025/b01-c-specification-r1-review.md). Reviewed commit `1e81422900cc476e6ec5f660dd17f649cfaaebb0`, Markdown SHA-256 `782c15c7dfac8ab0c02a3d5b07b596c4989f79bdeffe3ec51301c14d356abc62`. No protected benchmark digest or approval exists. B01 and FREQ-01 remain blocked.
+**Current handoff · 2026-12-18** — PLANNING. [B01-C revision 1 readiness assessment](../studies/hgsoc-2025/b01-c-r1-readiness.md) recommends **holding benchmark approval**. The reviewed specification is unchanged. Open items include rights, software and comparator pins, sealed challenges, measured limits and demonstrated isolation. No protected manifest is available for review. B01 and FREQ-01 remain blocked.
+
+**Next decision** — The owner should define intended use, designate a human custodian, independent analyst and evaluator, and specify which private preparation activities and limits are authorised. Identify existing approved storage and isolation options before any preparation. Keep private details outside public Git. No implementation, testing, fixture creation or provisioning is authorised by this assessment.
+
+## 2026-12-18 · Revision 1 specification review
+
+[B01-C v0.1 revision 1](../studies/hgsoc-2025/b01-c-specification-r1.md) received an [independent specification-only PASS](../studies/hgsoc-2025/b01-c-specification-r1-review.md). Reviewed commit `1e81422900cc476e6ec5f660dd17f649cfaaebb0`, Markdown SHA-256 `782c15c7dfac8ab0c02a3d5b07b596c4989f79bdeffe3ec51301c14d356abc62`. No protected benchmark digest or approval exists. B01 and FREQ-01 remain blocked.
 
 **Next session** — Scientific Planner, document readiness for the approval gates in revision 1. Identify unresolved rights, software pins, independent challenge custody, resource verification and isolation requirements. Separate available evidence from work requiring further authorisation. The human custodian must freeze the complete manifest for independent review and owner approval against the same digest, scope and budget. No implementation or automation is authorised.
 
