@@ -68,3 +68,7 @@ The [planner proposal](../studies/hgsoc-2025/b01-c-r1-custody-proposal.md) separ
 ## 2026-12-18 · Combined owner and custodian duties
 
 The owner designated themselves human custodian. Stage A covered existing documentation only. The [Stage B proposal](../studies/hgsoc-2025/b01-c-r1-stage-b-proposal.md) recommends separate decision and operation records, independent control of retention and audit settings, and a witness independent of the operator. These safeguards remain proposals. No Stage B execution, private evidence preparation or implementation has been authorised.
+
+## 2026-12-18 · Stage B design returned for revision
+
+The [independent review](../studies/hgsoc-2025/b01-c-r1-stage-b-review.md) found that submission permissions cannot establish exclusive promotion rights and a single rejection cannot establish all transfer checks. Preserve the reviewed proposal. Require a revised design and fresh review before considering a Stage B grant. The verdict concerns the plan only. No facility was tested.

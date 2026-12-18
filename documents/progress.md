@@ -1,5 +1,11 @@
 # Progress
-**Current handoff · 2026-12-18** — PLANNING. Stage A was a documentation review only. The product owner will also act as human custodian. A fresh planner drafted the [Stage B isolation demonstration](../studies/hgsoc-2025/b01-c-r1-stage-b-proposal.md). Stage B is pending and no demonstration has run.
+**Current handoff · 2026-12-18** — PLANNING. The [independent Stage B review](../studies/hgsoc-2025/b01-c-r1-stage-b-review.md) returned **FAIL for the design** at commit `8b83a65a16a35a2908def395ed4719fdde66138f`. Execution remains blocked. No demonstration ran. The B01-C revision 1 specification PASS stands.
+
+**Next session** — Scientific Planner, draft a separate revision of the Stage B proposal. Require evidence that only the custodian can promote verified copies, accounting for the combined owner and custodian appointment. Specify separate invalid handoffs for digest, length, name, link and extra file, each with a documented cause and no release. Preserve the original and request fresh review. No execution or implementation.
+
+## 2026-12-18 · Stage B proposal
+
+Stage A was a documentation review only. The product owner will also act as human custodian. A fresh planner drafted the [Stage B isolation demonstration](../studies/hgsoc-2025/b01-c-r1-stage-b-proposal.md).
 
 **Next decision** — Review the proposed independent witness and limits. Privately identify any existing authorised facility, who controls the audit and retention settings, and how evidence will be retained. Resolve gaps and define the exact operations before considering a separate Stage B grant. No implementation or benchmark approval.
 
