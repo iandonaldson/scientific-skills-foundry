@@ -1,5 +1,11 @@
 # Progress
-**Current handoff · 2026-12-18** — PLANNING. [B01-C revision 1 readiness assessment](../studies/hgsoc-2025/b01-c-r1-readiness.md) recommends **holding benchmark approval**. The reviewed specification is unchanged. Open items include rights, software and comparator pins, sealed challenges, measured limits and demonstrated isolation. No protected manifest is available for review. B01 and FREQ-01 remain blocked.
+**Current handoff · 2026-12-18** — PLANNING. The [B01-C revision 1 custody and preparation proposal](../studies/hgsoc-2025/b01-c-r1-custody-proposal.md) awaits owner review. All proposed stages are pending. No custodian has been appointed through this proposal, no private store has been verified and no benchmark has been approved.
+
+**Next decision** — Privately identify the owner and proposed human custodian and decide whether to authorise stage A only. The recommendation is one zero-spend desk review of existing non-sensitive documentation, capped at 60 minutes. Record the decision, scope, actors, limits and expiry privately. Defer if no suitable private decision channel exists. Do not start probes, acquisition, fixture preparation, implementation or automation. Keep names, storage details and evidence out of public Git.
+
+## 2026-12-18 · Prior readiness assessment
+
+[B01-C revision 1 readiness assessment](../studies/hgsoc-2025/b01-c-r1-readiness.md) recommends **holding benchmark approval**. The reviewed specification is unchanged. Open items include rights, software and comparator pins, sealed challenges, measured limits and demonstrated isolation. No protected manifest is available for review. B01 and FREQ-01 remain blocked.
 
 **Next decision** — The owner should define intended use, designate a human custodian, independent analyst and evaluator, and specify which private preparation activities and limits are authorised. Identify existing approved storage and isolation options before any preparation. Keep private details outside public Git. No implementation, testing, fixture creation or provisioning is authorised by this assessment.
 

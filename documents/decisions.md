@@ -60,3 +60,7 @@ Keep the original register, FREQ-01 contract and failed comparison unchanged. Re
 ## 2026-12-18 · B01-C approval readiness
 
 The [Scientific Planner assessment](../studies/hgsoc-2025/b01-c-r1-readiness.md) recommends holding approval. The public specification digest identifies the reviewed document. Only the human custodian can freeze the full evidence package once the open requirements are met. Obtain independent review and an explicit owner decision on the same manifest digest, scope and budget. Candidate execution evidence belongs to a later, separately authorised phase.
+
+## 2026-12-18 · Custody proposal pending owner decision
+
+The [planner proposal](../studies/hgsoc-2025/b01-c-r1-custody-proposal.md) separates preparation from independent review of the frozen package. It favours existing protected local storage with an institutional archive as an alternative. Neither option has been verified. The proposed first grant covers documentation review only. Each subsequent activity requires its own decision. No staffing, storage, access, spending or benchmark decision was made.
