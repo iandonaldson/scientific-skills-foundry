@@ -1,5 +1,11 @@
 # Progress
-**Current handoff · 2026-12-18** — PLANNING. [Independent specification review](../studies/hgsoc-2025/b01-c-specification-review.md) returned **FAIL** for B01-C v0.1 revision 0 at `742d5114527eea82fa4ab5a551bcc7ff736332b0`. The aggregate evidence remains suitable. No benchmark was approved. B01 and FREQ-01 remain blocked.
+**Current handoff · 2026-12-18** — PLANNING. [B01-C v0.1 revision 1](../studies/hgsoc-2025/b01-c-specification-r1.md) received an [independent specification-only PASS](../studies/hgsoc-2025/b01-c-specification-r1-review.md). Reviewed commit `1e81422900cc476e6ec5f660dd17f649cfaaebb0`, Markdown SHA-256 `782c15c7dfac8ab0c02a3d5b07b596c4989f79bdeffe3ec51301c14d356abc62`. No protected benchmark digest or approval exists. B01 and FREQ-01 remain blocked.
+
+**Next session** — Scientific Planner, document readiness for the approval gates in revision 1. Identify unresolved rights, software pins, independent challenge custody, resource verification and isolation requirements. Separate available evidence from work requiring further authorisation. The human custodian must freeze the complete manifest for independent review and owner approval against the same digest, scope and budget. No implementation or automation is authorised.
+
+## 2026-12-18 · Revision 0 review
+
+[Independent specification review](../studies/hgsoc-2025/b01-c-specification-review.md) returned **FAIL** for B01-C v0.1 revision 0 at `742d5114527eea82fa4ab5a551bcc7ff736332b0`. The aggregate evidence remains suitable. No benchmark was approved. B01 and FREQ-01 remain blocked.
 
 **Next session** — Scientific Planner, prepare a separate revision that defines worksheet boundaries and blank-sheet behaviour and requires challenges with competing errors. Address the examples in the review. Preserve revision 0, prior verdicts and exact scientific thresholds. Request fresh independent review of the revised specification. No implementation or candidate testing.
 

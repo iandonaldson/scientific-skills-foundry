@@ -52,3 +52,7 @@ The [independent specification review](../studies/hgsoc-2025/b01-c-specification
 The [B01-C v0.1 revision 0 proposal](../studies/hgsoc-2025/b01-c-specification.md) separates the Figure 4C benchmark from the blocked Figure 4B contract. The specification digest in [progress](progress.md) identifies the document an evaluator should review. It does not authenticate a protected benchmark bundle. The prior suitability verdict covers the publication evidence only.
 
 Keep the original register, FREQ-01 contract and failed comparison unchanged. Record the evaluator's verdict and any owner decision separately against the exact revision reviewed. Changes to the proposed requirements require a new revision and fresh review. A documentation commit confers no implementation permission.
+
+## 2026-12-18 · B01-C revision 1 specification review
+
+[Revision 1](../studies/hgsoc-2025/b01-c-specification-r1.md) sets bounds from all occupied cells before selecting fields, so partially populated records cannot disappear. It requires competing defects to check global, row and within-row precedence. The [independent evaluator](../studies/hgsoc-2025/b01-c-specification-r1-review.md) found both previous issues resolved. Retain the exact 182/324 and 159/324 targets. The PASS applies only to the specification. Protected evidence, independent manifest review and owner approval remain outstanding.
