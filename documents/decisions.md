@@ -72,3 +72,7 @@ The owner designated themselves human custodian. Stage A covered existing docume
 ## 2026-12-18 · Stage B design returned for revision
 
 The [independent review](../studies/hgsoc-2025/b01-c-r1-stage-b-review.md) found that submission permissions cannot establish exclusive promotion rights and a single rejection cannot establish all transfer checks. Preserve the reviewed proposal. Require a revised design and fresh review before considering a Stage B grant. The verdict concerns the plan only. No facility was tested.
+
+## 2026-12-18 · Stage B proposal v2 pending review
+
+[Proposal v2](../studies/hgsoc-2025/b01-c-r1-stage-b-proposal-v2.md) separates promotion rights from submission rights and requires distinct, enforceable owner and custodian permissions. It defines separate digest, length, name, link and extra-file cases. Each requires an attributable rejection and evidence that neither the output nor the expectation became accessible. Preserve the earlier failure. No controls have been demonstrated. A positive design review and a separate owner grant remain prerequisites for execution.

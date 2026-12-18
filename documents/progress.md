@@ -1,5 +1,11 @@
 # Progress
-**Current handoff · 2026-12-18** — PLANNING. The [independent Stage B review](../studies/hgsoc-2025/b01-c-r1-stage-b-review.md) returned **FAIL for the design** at commit `8b83a65a16a35a2908def395ed4719fdde66138f`. Execution remains blocked. No demonstration ran. The B01-C revision 1 specification PASS stands.
+**Current handoff · 2026-12-18** — PLANNING. [Stage B proposal v2](../studies/hgsoc-2025/b01-c-r1-stage-b-proposal-v2.md) awaits fresh independent design review. Raw Markdown SHA-256 `35ee9270495c26d5ac47b054f2c2d76e212060865d26681ffe661f0910d24faa`. Stage B remains blocked and unexecuted. The B01-C revision 1 specification is unchanged.
+
+**Next session** — Fresh Scientific Evaluator, review v2 by document inspection only. Record the commit and verify the digest. Assess both prior findings, including inherited promotion rights under combined duties and the valid control plus five separate rejections with evidence of no release. Check the proposed limits, stop conditions and witness independence. Record a separate design verdict and outstanding prerequisites. Do not execute Stage B, implement or grant approval.
+
+## 2026-12-18 · Original Stage B review
+
+The [independent Stage B review](../studies/hgsoc-2025/b01-c-r1-stage-b-review.md) returned **FAIL for the design** at commit `8b83a65a16a35a2908def395ed4719fdde66138f`. Execution remains blocked. No demonstration ran. The B01-C revision 1 specification PASS stands.
 
 **Next session** — Scientific Planner, draft a separate revision of the Stage B proposal. Require evidence that only the custodian can promote verified copies, accounting for the combined owner and custodian appointment. Specify separate invalid handoffs for digest, length, name, link and extra file, each with a documented cause and no release. Preserve the original and request fresh review. No execution or implementation.
 
