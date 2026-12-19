@@ -1,5 +1,11 @@
 # Progress
-**Current handoff · 2026-12-18** — PLANNING. [Stage B proposal v2](../studies/hgsoc-2025/b01-c-r1-stage-b-proposal-v2.md) awaits fresh independent design review. Raw Markdown SHA-256 `35ee9270495c26d5ac47b054f2c2d76e212060865d26681ffe661f0910d24faa`. Stage B remains blocked and unexecuted. The B01-C revision 1 specification is unchanged.
+**Current handoff · 2026-12-19** — PLANNING. [Independent Stage B v2 review](../studies/hgsoc-2025/b01-c-r1-stage-b-review-v2.md) returned **design PASS, execution BLOCKED** for [proposal v2](../studies/hgsoc-2025/b01-c-r1-stage-b-proposal-v2.md) at `3045c71b14e5955d7af9bf9ab7906732633d2c32`. Both design findings were resolved. No demonstration, tests or implementation ran.
+
+**Next decision** — The owner and custodian should privately document existing facilities, enforceable separation of their two roles, independent witness arrangements and a finite schedule within the proposed limits. If prerequisites are met, consider a separate signed, expiring Stage B grant. Until then, defer execution. The benchmark remains unapproved.
+
+## 2026-12-18 · Stage B v2 review request
+
+Raw proposal Markdown SHA-256 `35ee9270495c26d5ac47b054f2c2d76e212060865d26681ffe661f0910d24faa`. The B01-C revision 1 specification is unchanged.
 
 **Next session** — Fresh Scientific Evaluator, review v2 by document inspection only. Record the commit and verify the digest. Assess both prior findings, including inherited promotion rights under combined duties and the valid control plus five separate rejections with evidence of no release. Check the proposed limits, stop conditions and witness independence. Record a separate design verdict and outstanding prerequisites. Do not execute Stage B, implement or grant approval.
 

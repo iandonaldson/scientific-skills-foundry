@@ -76,3 +76,7 @@ The [independent review](../studies/hgsoc-2025/b01-c-r1-stage-b-review.md) found
 ## 2026-12-18 · Stage B proposal v2 pending review
 
 [Proposal v2](../studies/hgsoc-2025/b01-c-r1-stage-b-proposal-v2.md) separates promotion rights from submission rights and requires distinct, enforceable owner and custodian permissions. It defines separate digest, length, name, link and extra-file cases. Each requires an attributable rejection and evidence that neither the output nor the expectation became accessible. Preserve the earlier failure. No controls have been demonstrated. A positive design review and a separate owner grant remain prerequisites for execution.
+
+## 2026-12-19 · Stage B v2 design passed
+
+The [independent evaluator](../studies/hgsoc-2025/b01-c-r1-stage-b-review-v2.md) found the exclusive promotion and handoff requirements adequate on paper. Keep the original design failure on record. Execution remains blocked pending evidence of suitable facilities, independent oversight, feasibility and a separate owner grant. This verdict gives no assurance about actual isolation and does not approve the benchmark.
