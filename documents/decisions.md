@@ -80,3 +80,7 @@ The [independent review](../studies/hgsoc-2025/b01-c-r1-stage-b-review.md) found
 ## 2026-12-19 · Stage B v2 design passed
 
 The [independent evaluator](../studies/hgsoc-2025/b01-c-r1-stage-b-review-v2.md) found the exclusive promotion and handoff requirements adequate on paper. Keep the original design failure on record. Execution remains blocked pending evidence of suitable facilities, independent oversight, feasibility and a separate owner grant. This verdict gives no assurance about actual isolation and does not approve the benchmark.
+
+## 2026-12-19 · Stage B readiness assessment
+
+The [Scientific Planner](../studies/hgsoc-2025/b01-c-r1-stage-b-readiness.md) recommends deferral. No operating grant is evidenced. The required observations are defined, but the operation count, timing and evidence volume remain unconfirmed. Keep all checks and reserve the full closure window. If existing controls or limits cannot support the plan, return the gap for a separate decision.

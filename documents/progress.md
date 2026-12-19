@@ -1,5 +1,11 @@
 # Progress
-**Current handoff · 2026-12-19** — PLANNING. [Independent Stage B v2 review](../studies/hgsoc-2025/b01-c-r1-stage-b-review-v2.md) returned **design PASS, execution BLOCKED** for [proposal v2](../studies/hgsoc-2025/b01-c-r1-stage-b-proposal-v2.md) at `3045c71b14e5955d7af9bf9ab7906732633d2c32`. Both design findings were resolved. No demonstration, tests or implementation ran.
+**Current handoff · 2026-12-19** — PLANNING. The [Stage B readiness assessment](../studies/hgsoc-2025/b01-c-r1-stage-b-readiness.md) recommends **defer execution**. The design PASS stands. Only public documents were reviewed. No private records were inspected and no facility was tested.
+
+**Next decision** — The owner and custodian should privately compare existing records with the six gates in the assessment. Confirm facility and recovery arrangements, evidence policy, enforceable separation of duties, independent oversight and a bounded schedule before considering a signed, expiring Stage B grant. Report only sanitised status and gaps here. No execution or implementation is authorised.
+
+## 2026-12-19 · Stage B design review
+
+[Independent Stage B v2 review](../studies/hgsoc-2025/b01-c-r1-stage-b-review-v2.md) returned **design PASS, execution BLOCKED** for [proposal v2](../studies/hgsoc-2025/b01-c-r1-stage-b-proposal-v2.md) at `3045c71b14e5955d7af9bf9ab7906732633d2c32`. Both design findings were resolved. No demonstration, tests or implementation ran.
 
 **Next decision** — The owner and custodian should privately document existing facilities, enforceable separation of their two roles, independent witness arrangements and a finite schedule within the proposed limits. If prerequisites are met, consider a separate signed, expiring Stage B grant. Until then, defer execution. The benchmark remains unapproved.
 
